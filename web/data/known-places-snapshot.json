@@ -1275,6 +1275,11 @@
     "address": "Trung Việt 2, phường An Tường, TP Tuyên Quang"
   },
   {
+    "name": "Nhà xe Bảo Yến",
+    "type": "dilai",
+    "address": "95 Chiến Thắng Sông Lô, phường Tân Quang, TP Tuyên Quang"
+  },
+  {
     "name": "Nhà xe Cường An",
     "type": "dilai",
     "address": "Bến xe khách Tuyên Quang, số 95 đường Chiến Thắng Sông Lô, phường Tân Quang, TP Tuyên Quang"
@@ -1638,6 +1643,11 @@
     "name": "Trốn Studio Coffee",
     "type": "an",
     "address": "32 đường Lý Thái Tổ, TP Tuyên Quang"
+  },
+  {
+    "name": "Trung Nguyên Legend Café Vincom Plaza Tuyên Quang",
+    "type": "an",
+    "address": "Tầng 3, TTTM Vincom Plaza Tuyên Quang, 260 Quang Trung, phường Phan Thiết, TP Tuyên Quang"
   },
   {
     "name": "Trung tâm Thể Thao FMC Thành Tuyên",
