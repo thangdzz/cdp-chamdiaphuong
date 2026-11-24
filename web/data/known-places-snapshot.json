@@ -370,6 +370,11 @@
     "address": "Số nhà 120, đường Bình Thuận, phường Minh Xuân, TP Tuyên Quang"
   },
   {
+    "name": "Doanh Nhân Trẻ Pickleball Club House",
+    "type": "choi",
+    "address": "279A Lý Nam Đế / đường Lý Thái Tổ, phường Minh Xuân, TP Tuyên Quang"
+  },
+  {
     "name": "Dũng Hiền - Cho thuê xe máy",
     "type": "dilai",
     "address": "58 Nguyễn Lương Bằng, TP Tuyên Quang"
@@ -1493,6 +1498,11 @@
     "name": "Sáu Được - Cháo Dinh Dưỡng",
     "type": "an",
     "address": "42 Xã Tắc, TP Tuyên Quang"
+  },
+  {
+    "name": "Sân Pickleball VIP Tuyên Quang",
+    "type": "choi",
+    "address": "Số 4 đường Lê Hồng Phong, tổ 14, phường Minh Xuân, TP Tuyên Quang"
   },
   {
     "name": "Sen Vàng BBQ",
